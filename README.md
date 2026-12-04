@@ -2,7 +2,7 @@
 
 The landing page for Ventris Tools, live at <https://ventris-tools.github.io>.
 
-Ventris Tools is an open-source project for understanding EEG. Its first tool is Ventris, a web-based EEG decoding app.
+Ventris Tools is an open-source project that brings brain-computer interfaces to the browser. Its first tool is Ventris, for exploring and understanding recorded EEG. Live applications come next, each with its own name and page.
 
 ## Run it locally
 
